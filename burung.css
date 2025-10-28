@@ -1,0 +1,281 @@
+/* === RESET & BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: #b05048;
+  color: rgb(31, 1, 1); 
+  line-height: 1.7;
+  overflow-x: hidden;
+  animation: fadeIn 1s ease;
+
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 42px;
+  color: rgb(29, 7, 7);                 
+  -webkit-text-stroke: 1.5px rgb(23, 11, 11); 
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes floatUp {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* === HEADER === */
+#header {
+  text-align: center;
+  background: linear-gradient(135deg, #6f1c1a, #bd9492);
+  color: rgb(52, 12, 12);
+  padding: 60px 20px;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease;
+}
+
+#header h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+#header blockquote {
+  font-style: italic;
+  font-size: 18px;
+  opacity: 0.95;
+  line-height: 1.6;
+}
+
+#soekarno {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #100a0a;
+}
+
+/* === NAVIGATION === */
+.link {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 12px 0;
+  animation: fadeIn 1.2s ease;
+}
+
+.link ul {
+  list-style: none;
+  text-align: center;
+}
+
+.link li {
+  display: inline-block;
+  margin: 0 25px;
+}
+
+.link a {
+  text-decoration: none;
+  color: #621f1e;
+  font-weight: 600;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.link a:hover {
+  color: #6f312e;
+  transform: scale(1.1);
+}
+
+/* === MAIN IMAGE SECTION === */
+.gambar {
+  text-align: center;
+  margin: 50px 0;
+  animation: zoomIn 1s ease;
+}
+
+.gambar img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gambar img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* === CONTENT TEXT === */
+.isi {
+  width: 80%;
+  margin: 40px auto;
+  font-size: 16px;
+  animation: fadeIn 1.2s ease;
+}
+
+.isi p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.jawa {
+  color: #360706;
+  font-weight: 600;
+}
+
+/* === PROFILE SECTION === */
+#profil,
+#beternak,
+.promo {
+  width: 80%;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+  padding: 35px;
+  animation: zoomIn 1s ease;
+  transition: transform 0.4s ease;
+}
+
+#profil:hover,
+#beternak:hover,
+.promo:hover {
+  transform: translateY(-5px);
+}
+
+#profil h3,
+#beternak h3,
+.promo h2 {
+  color: #912121;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#profil ul,
+#beternak ol {
+  margin-left: 25px;
+  line-height: 1.8;
+}
+
+/* === BETERNAR === */
+#beternak h4 {
+  color: #d44333;
+  margin-top: 18px;
+}
+
+/* === IMAGE COLLECTION === */
+.koleksi {
+  text-align: center;
+  margin: 50px 0;
+  animation: fadeIn 1.5s ease;
+}
+
+.koleksi img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  animation: floatUp 4s ease-in-out infinite;
+}
+
+.koleksi img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  animation: none;
+}
+
+/* === PROMO SECTION === */
+.promo {
+  border: 2px dashed #d50707;
+  text-align: center;
+}
+
+.promo h2 {
+  color: #cb0606;
+  font-size: 24px;
+}
+
+.promo h3 {
+  color: #333;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.promo strong {
+  color: #910505;
+  font-size: 22px;
+}
+
+.promo del {
+  color: hsl(2, 90%, 51%);
+}
+
+#Wa {
+  background: #451311;
+  color: rgb(222, 216, 29);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.promo ol {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.promo li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+.promo a {
+  color: #670c0c;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.promo a:hover {
+  color: #d01e0e;
+}

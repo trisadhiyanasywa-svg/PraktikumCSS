@@ -1,0 +1,127 @@
+body {
+  background-color: rgb(112, 208, 235);
+  font-family: "Times New Roman", Times, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(13, 4, 42);
+}
+
+p {
+  text-align: justify;
+  width: fit-content;
+}
+
+.center {
+  width: 50%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.foto {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  padding: auto;
+}
+
+.foto img {
+  width: 23%;
+}
+.img {
+  border: 3px solid #d5ebcf;
+  border-radius: 25px;
+  display: block;
+  width: fit-content;
+  padding-left: auto;
+  padding-right: auto;
+}
+
+.cod {
+  background-color: rgb(5, 3, 11);
+  width: 30%;
+  margin-left: auto;
+  margin-right: auto;
+
+  padding: 10px 15px;
+  border: 1px dotted red;
+  text-align: center;
+  font-weight: bold;
+  color: rgb(233, 212, 25);
+  border: 2px dotted rgb(225, 225, 72);
+  border-radius: 15px;
+}
+.cod p {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  justify-content: center;
+}
+.manfaat {
+  background-color: rgb(213, 220, 219);
+}
+
+.promo {
+  text-align: center;
+  color: red;
+}
+
+#tombol {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: 2px solid whitesmoke;
+  background-color: yellow;
+  color: red;
+}
+.harga {
+  margin: 30px;
+  padding: 20px;
+}
+
+.harga h2 {
+  text-align: center;
+  color: rgb(4, 27, 25);
+}
+
+.harga table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.harga th {
+  background-color: rgb(19, 56, 80);
+  color: white;
+  padding: 12px;
+  border: 1px solid black;
+}
+
+.harga td {
+  padding: 10px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+.harga .baris1 {
+  background-color: rgb(228, 233, 241);
+}
+
+.harga .baris2 {
+  background-color: #e3eef4;
+}
+
+.harga .baris3 {
+  background-color: rgb(225, 234, 240);
+}
+
+.harga .baris4 {
+  background-color: rgb(224, 240, 255);
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
